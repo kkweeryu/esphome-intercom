@@ -12,7 +12,7 @@ substitutions:
       microphone: mic_main
       task_stack_in_psram: true
       models:
-      - model: alexa
+      - model: okay_nabu
   firmware_voip_binding:
     voip_stack:
       use_ha_as_first_contact: true

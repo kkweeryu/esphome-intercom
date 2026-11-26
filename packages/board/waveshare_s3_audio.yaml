@@ -37,8 +37,13 @@ i2c:
     scl: ${codec_i2c_scl_pin}
     scan: false
 wifi:
-  ssid: !secret 'wifi_ssid'
-  password: !secret 'wifi_password'
+  networks:
+    - ssid: !secret wifi_ssid_office
+      password: !secret wifi_password_office
+    - ssid: !secret wifi_ssid_home
+      password: !secret wifi_password_home
+    - ssid: !secret wifi_ssid_nongmak
+      password: !secret wifi_password_nongmak
   power_save_mode: NONE
 api:
   custom_services: true
